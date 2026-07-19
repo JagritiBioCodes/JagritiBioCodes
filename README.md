@@ -4,64 +4,64 @@
 
 I am currently pursuing an MSc in Biotechnology at Shoolini University with a strong interest in computational biology, cancer genomics, bioinformatics, and healthcare data science. My goal is to integrate biological research with programming, statistics, and machine learning to solve real-world biomedical problems.
 
----
 
-## 🔬 Research Interests
 
-- Computational Biology
-- Cancer Genomics
-- Bioinformatics
-- Biostatistics
-- Machine Learning for Healthcare
-- Molecular Oncology
-- Translational Research
+#  Featured Projects
 
----
+## 1. LUAD Transcriptomics Analysis
 
-## 🧬 Current Research Experience
+An end-to-end computational biology project demonstrating transcriptomic analysis of Lung Adenocarcinoma (LUAD) using Python. The project includes exploratory data analysis, statistical visualization, biomarker identification, and an executive dashboard.
 
-- Transcriptomic analysis of ceRNA regulatory networks in Lung Adenocarcinoma
-- Gene expression analysis using public cancer datasets
-- Biological data interpretation
-- Bioinformatics-based cancer research
+ Repository:
+https://github.com/JagritiBioCodes/LUAD-Transcriptomics-Analysis
 
----
 
-## 🛠 Bioinformatics Tools
 
-- BLAST
-- GEPIA
-- UALCAN
-- cBioPortal
-- NCBI
-- SPSS
-- RStudio
+## 2. Computational Biology with Python
 
----
+A research-oriented learning portfolio covering Python programming, bioinformatics, transcriptomics, biostatistics, scientific visualization, and cancer genomics.
 
-## 💻 Currently Learning
+ Repository:
+https://github.com/JagritiBioCodes/Python-for-Biologists
 
-- Python
-- Git & GitHub
-- Data Analysis with Pandas
-- NumPy
-- Matplotlib
-- Machine Learning
-- Healthcare AI
+**Current Independent Learning**
 
----
+* Developing reproducible Python-based workflows for computational biology and transcriptomic data analysis.
+* Building an open-source computational biology GitHub portfolio focused on bioinformatics, transcriptomics, and cancer genomics.
+* Learning RNA-seq analysis, scientific visualization, and reproducible research using Python.
+* Contributing to a book chapter titled *Multi-Omics Approaches in Precision Medicine.
 
-## 🚀 Upcoming Projects
+  
 
-- TCGA Lung Adenocarcinoma Gene Expression Analysis
-- Machine Learning Based Breast Cancer Prediction
-- Biostatistical Analysis using R
-- Healthcare Data Analytics
+# Technical Skills
 
----
+### Programming
 
-## 📫 Connect with Me
+* Python
+* Jupyter Notebook
+* Git & GitHub
 
-Email: jagritisingh2809@gmail.com
+### Libraries
 
-LinkedIn: (Coming Soon)
+* Pandas
+* NumPy
+* Matplotlib
+
+### Domains
+
+* Computational Biology
+* Bioinformatics
+* Transcriptomics
+* Cancer Genomics
+* Biostatistics
+* Scientific Data Visualization
+
+  
+
+#  Contact
+
+ Email: jagritisingh2809@gmail.com
+
+ GitHub:
+https://github.com/JagritiBioCodes
+

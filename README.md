@@ -1,4 +1,4 @@
-# Hi there, I'm Jagriti Singh 👋
+# Hi there, I'm Jagriti Singh 
 
 ## MSc Biotechnology Student | Computational Biology & Bioinformatics Enthusiast
 
